@@ -1,0 +1,48 @@
+body {
+    background-color: #3194ce;
+}
+/*formato de texto*/
+h1,p{
+    color: aliceblue;
+    font-family: cursive;
+    text-decoration: dotted;
+    text-transform: ;
+    }
+    
+    
+    
+    
+    
+    .colorrosa{
+        color: rgb(184, 96, 64);
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: underline;
+    text-align: left;
+    }
+
+
+
+
+    .hola{
+
+        color: black;
+        text-transform: lowercase;
+
+    }
+
+
+
+
+    .nono{
+
+        color: rgb(112, 15, 223);
+        text-transform: capitalize;
+    }
+    #uno{
+        color: rgb(247, 30, 30);
+    }
+
+    .button{
+        background-color: aquamarine;
+        color: rgb(199, 146, 33);
+    }
